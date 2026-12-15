@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NORTE — Barbearia · Porto | Demo</title>
+<meta name="description" content="Da tesoura à toalha quente, cada detalhe conta. Escolhe o serviço e reserva o teu lugar na Baixa. Projeto demonstrativo.">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header id="top"><strong>NORTE</strong>
+<nav><a href="#info">Serviços</a><a href="#hours">Horários</a><button data-book>Marcar horário<span aria-hidden="true"> ↗</span></button></nav></header>
+<main>
+<div class="hero">
+<img src="hero.png" alt="Cadeira de couro numa barbearia tradicional" fetchpriority="high">
+<div><small>Barbearia · Porto</small>
+<h1>Um corte<br><em>à tua medida.</em></h1>
+<p>Da tesoura à toalha quente, cada detalhe conta. Escolhe o serviço e reserva o teu lugar na Baixa.</p>
+<button data-book>Marcar horário<span aria-hidden="true"> ↗</span></button></div></div>
+<section id="info">
+<h2>Serviços</h2>
+<div class="row"><div><h3>Corte clássico</h3>Tesoura e máquina · 40 min</div><b>24 €</b></div>
+<div class="row"><div><h3>Barba</h3>Toalha quente e navalha · 25 min</div><b>16 €</b></div>
+<div class="row"><div><h3>Corte e barba</h3>O ritual completo · 60 min</div><b>36 €</b></div>
+</section>
+<section id="hours">
+<h2>Horários</h2>
+<p>Terça a sábado · 10h às 19h</p>
+<details><summary>Como funciona a marcação?</summary><p>Escolha o serviço, a data e uma das horas de exemplo. Esta demonstração não cria reservas reais.</p></details>
+<button data-book>Marcar horário<span aria-hidden="true"> ↗</span></button></section>
+</main>
+<footer>© NORTE · Projeto fictício de portfólio <a href="#top">Voltar ao topo ↑</a></footer>
+<dialog aria-labelledby="title">
+<button class="close" aria-label="Fechar">×</button>
+<h2 id="title">Marcar horário</h2>
+<p>Simulação · Terça a sábado · 10h às 19h</p>
+<form data-closed="01">
+<label>Serviço<select name="kind"><option>Corte clássico</option><option>Barba</option><option>Corte e barba</option></select></label>
+<label>Data<input name="day" type="date" required></label>
+<label>Hora<select name="hour"><option>10:00</option><option>14:30</option><option>16:00</option></select></label>
+<button>Simular marcação</button>
+</form>
+<output aria-live="polite"></output>
+</dialog>
+</body></html>
